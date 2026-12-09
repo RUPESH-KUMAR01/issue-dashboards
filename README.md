@@ -1,8 +1,8 @@
-# Issue Dashboards
+# Sherlog
 
 **Every New Relic issue gets its own investigation dashboard, designed by AI while you watch.**
 
-When an alert fires, the first ten minutes usually go on working out which charts to open. Connect a New Relic key and this app does it for you: one tab per recent issue, each with a dashboard built for that problem, a likely cause, and the query behind every number.
+When an alert fires, the first ten minutes usually go on working out which charts to open. Connect a New Relic key and Sherlog does it for you: one tab per recent issue, each with a dashboard built for that problem, a likely cause, and the query behind every number.
 
 ![A dashboard for an error-rate issue, with the likely cause at the top and the OpenUI code that built it alongside](docs/dashboard.png)
 

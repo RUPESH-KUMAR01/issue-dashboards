@@ -1,5 +1,5 @@
 {
-  "name": "issue-dashboards",
+  "name": "sherlog",
   "private": true,
   "scripts": {
     "generate": "openui --no-telemetry generate src/lib/library.tsx --spec --out src/generated/spec.json",

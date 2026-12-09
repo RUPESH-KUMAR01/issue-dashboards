@@ -127,8 +127,8 @@ export default function Page() {
 
   if (!accounts.length) return (
     <main className="connect">
-      <h1>A dashboard for every issue</h1>
-      <p>Connect New Relic to see issues from the last 30 minutes, each with a dashboard built for it.</p>
+      <h1>Sherlog</h1>
+      <p>A dashboard for every issue. Connect New Relic to see issues from the last 30 minutes, each with a dashboard built for it.</p>
       {/* Until scripts load, the browser would submit this itself and put the key in the URL. So: no
           name on the input (nothing to submit), POST rather than GET, and disabled until ready. */}
       <form method="post" onSubmit={connect}>
