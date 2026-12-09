@@ -1,0 +1,31 @@
+{
+  "name": "issue-dashboards",
+  "private": true,
+  "scripts": {
+    "generate": "openui --no-telemetry generate src/lib/library.tsx --spec --out src/generated/spec.json",
+    "predev": "npm run generate",
+    "dev": "next dev -H 127.0.0.1",
+    "prebuild": "npm run generate",
+    "build": "next build",
+    "start": "next start -H 127.0.0.1",
+    "test": "node --test src/lib/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@openuidev/dashboard-library": "1.1.1",
+    "@openuidev/lang-core": "1.3.0",
+    "@openuidev/react-lang": "1.3.0",
+    "next": "^16.3.0",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@openuidev/cli": "0.6.4",
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "typescript": "^5"
+  },
+  "pnpm": { "onlyBuiltDependencies": ["esbuild", "sharp"] }
+}
